@@ -1,0 +1,26 @@
+{
+  "tf-v1": {
+    "ok": true,
+    "verified": true,
+    "license": "Apache-2.0",
+    "stateRoot": "sha256-be175b1333f4bdf7d42b696756ece9e33ad01d127a3d25c81549ab90f2154643",
+    "sha256": "4b05bc4d5bbfe0c8d1a11ccfa5fa347b8306aea9c2fca75b0da1d0d4bdee2fa0",
+    "chunks": 2,
+    "scopes": [
+      "security"
+    ],
+    "findingsCount": 0
+  },
+  "tf-v2": {
+    "ok": true,
+    "verified": true,
+    "license": "Apache-2.0",
+    "stateRoot": "sha256-9529cf4914393565c0cafbeb0bca58f7ee16f5b8e804eba7b6a6df0049302865",
+    "sha256": "3711ff562a2d5d62130a092f424ad8da61f7158a16ddb9a04d5186ad606b85bf",
+    "chunks": 2,
+    "scopes": [
+      "security"
+    ],
+    "findingsCount": 0
+  }
+}

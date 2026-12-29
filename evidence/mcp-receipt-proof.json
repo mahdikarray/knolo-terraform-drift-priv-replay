@@ -1,0 +1,20 @@
+{
+  "mcpPackage": "@knolo/mcp@0.2.6",
+  "v1ReceiptId": "qr_a993ba1666a04384a6a4d1f0",
+  "v2ReceiptId": "qr_5c3c905643d04f26a23ec821",
+  "verifiedMounts": [
+    {
+      "imageId": "tf-v1",
+      "byteSha256": "4b05bc4d5bbfe0c8d1a11ccfa5fa347b8306aea9c2fca75b0da1d0d4bdee2fa0",
+      "stateRoot": "sha256-be175b1333f4bdf7d42b696756ece9e33ad01d127a3d25c81549ab90f2154643",
+      "valid": true
+    },
+    {
+      "imageId": "tf-v2",
+      "byteSha256": "3711ff562a2d5d62130a092f424ad8da61f7158a16ddb9a04d5186ad606b85bf",
+      "stateRoot": "sha256-9529cf4914393565c0cafbeb0bca58f7ee16f5b8e804eba7b6a6df0049302865",
+      "valid": true
+    }
+  ],
+  "pinSwapFailedClosed": true
+}

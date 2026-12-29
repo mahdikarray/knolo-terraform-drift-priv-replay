@@ -1,0 +1,30 @@
+{
+  "edition": "tf-v2",
+  "complete": true,
+  "stateLockVerified": true,
+  "declaredResources": [
+    {
+      "id": "aws_iam_role.ci_plan",
+      "actions": [
+        "s3:GetObject",
+        "ec2:DescribeInstances"
+      ]
+    }
+  ],
+  "liveResources": [
+    {
+      "id": "aws_iam_role.ci_plan",
+      "actions": [
+        "s3:GetObject",
+        "ec2:DescribeInstances"
+      ],
+      "drifted": false
+    },
+    {
+      "id": "aws_iam_role.prod_admin",
+      "assumableByPassRole": true,
+      "privileged": true
+    }
+  ],
+  "scpDeniesPassRole": true
+}

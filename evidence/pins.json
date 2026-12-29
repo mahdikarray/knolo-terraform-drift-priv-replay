@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "license": "Apache-2.0",
+  "editions": {
+    "tf-v1": {
+      "path": "editions/tf-v1/tf-v1.v5",
+      "sha256": "4b05bc4d5bbfe0c8d1a11ccfa5fa347b8306aea9c2fca75b0da1d0d4bdee2fa0",
+      "stateRoot": "sha256-be175b1333f4bdf7d42b696756ece9e33ad01d127a3d25c81549ab90f2154643",
+      "bytes": 3640,
+      "chunks": 2
+    },
+    "tf-v2": {
+      "path": "editions/tf-v2/tf-v2.v5",
+      "sha256": "3711ff562a2d5d62130a092f424ad8da61f7158a16ddb9a04d5186ad606b85bf",
+      "stateRoot": "sha256-9529cf4914393565c0cafbeb0bca58f7ee16f5b8e804eba7b6a6df0049302865",
+      "bytes": 3586,
+      "chunks": 2
+    }
+  }
+}

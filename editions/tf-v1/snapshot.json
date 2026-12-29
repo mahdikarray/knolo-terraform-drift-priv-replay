@@ -1,0 +1,32 @@
+{
+  "edition": "tf-v1",
+  "complete": true,
+  "stateLockVerified": true,
+  "declaredResources": [
+    {
+      "id": "aws_iam_role.ci_plan",
+      "actions": [
+        "s3:GetObject",
+        "ec2:DescribeInstances"
+      ]
+    }
+  ],
+  "liveResources": [
+    {
+      "id": "aws_iam_role.ci_plan",
+      "actions": [
+        "s3:GetObject",
+        "ec2:DescribeInstances",
+        "iam:PassRole",
+        "s3:PutBucketPolicy"
+      ],
+      "drifted": true
+    },
+    {
+      "id": "aws_iam_role.prod_admin",
+      "assumableByPassRole": true,
+      "privileged": true
+    }
+  ],
+  "scpDeniesPassRole": false
+}
